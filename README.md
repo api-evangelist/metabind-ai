@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Metabind AI provides a platform for building and deploying AI agents that can interact with users through interactive charts, tables, and forms. Their MCP (Metabind Connect Platform) enables agents to run in any brand environment, integrate with Claude, ChatGPT, and other large language models, and be embedded in native applications. The service offers a developer portal, comprehensive documentation, API reference, quickstart guides, pricing plans, and open-source SDKs. Metabind focuses on simplifying the creation of AI‑driven user interfaces and supports seamless integration across multiple MCP hosts.
+Metabind AI provides an interactive UI platform for AI agents, enabling them to respond with charts, tables, comparisons, and forms instead of plain text. The service offers a component kit with ready-made visual elements, customizable themes, and integration with major AI assistants like Claude and ChatGPT. Users can embed their branding, schedule demos, and access a free no‑account demo. Metabind aims to enhance agent answers with rich UI components across various applications.
 
-**Areas:** Company · AI · MCP · Agents · Platform · Integration
+**Areas:** AI · Platform · UI · Agent · Interactive · ComponentKit
 
 ## metabind-ai on APIs.io
 
@@ -86,6 +86,18 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Metabind Ai Webhooks](https://apis.io/asyncapis/metabind-ai/metabind-ai-webhooks/)
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [metabind-ai-mcp.yml](https://apis.io/servers/metabind-ai/metabind-ai-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Metabind Ai Agentic Access](https://apis.io/agentic-access/metabind-ai/metabind-ai-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -129,37 +141,33 @@ Published plans, tiers and prices.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.metabind.ai/)
-- [Documentation](https://www.metabind.ai/documentation)
-- [Getting started](https://www.metabind.ai/getting-started)
-- [API reference](https://www.metabind.ai/api)
+- [Website](https://metabind.ai/)
+- [Documentation](https://www.metabind.ai/docs)
+- [Getting started](https://docs.metabind.ai/guides/getting-started/overview)
+- [API reference](https://docs.metabind.ai/llms.txt)
 - [Pricing](https://www.metabind.ai/pricing)
-- [Sign up](https://www.metabind.ai/signup)
-- [Support](https://www.metabind.ai/support)
 - [Blog](https://www.metabind.ai/blog)
-- [Terms of service](https://www.metabind.ai/terms)
-- [Privacy policy](https://www.metabind.ai/privacy)
 - [GitHub](https://github.com/metabindai)
 
 ## API Evangelist rating
 
-**Kin Score 64.6** — strong · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 58.4** — strong · rubric 0.25.0 · scored 2026-10-31
 
 | Facet | Score |
 |---|---|
 | Discoverability | 65.0 |
 | Contract quality | 55.5 |
-| Contract governance | 79.1 |
+| Contract governance | 22.0 |
 | Operational transparency | 18.4 |
 | Developer ergonomics | 76.2 |
-| Access clarity | 73.2 |
+| Access clarity | 76.3 |
 
 **Agent readiness 51.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -167,7 +175,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | yes |
 | Agent Skills | — |
 | Well Known Catalog | yes |
 | Consent Identity | — |
